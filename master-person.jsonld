@@ -112,6 +112,64 @@
     {
       "@type": "Organization",
       "name": "International Sports Massage and Coaching Association (ISMCA)"
+    },
+    {
+      "@type": "OrganizationRole",
+      "@id": "https://augmanitai.com/autor/#din",
+      "roleName": [
+        "DIN-Experte und Gremienmitglied",
+        "DIN expert and committee member"
+      ],
+      "description": [
+        {
+          "@value": "Mitglied im DIN-Arbeitskreis für natürliche Sprachverarbeitung. Seit dem 2. Dezember 2026 im ISO Global Directory in dieser Rolle geführt.",
+          "@language": "de"
+        },
+        {
+          "@value": "Member of the DIN working group on natural language processing. Listed in this role in the ISO Global Directory as of 2 December 2026.",
+          "@language": "en"
+        }
+      ],
+      "memberOf": {
+        "@type": "Organization",
+        "@id": "https://augmanitai.com/autor/#din-na-105-00-06-01-gak",
+        "name": "Gemeinschaftsarbeitskreis NAT/NIA: Natural Language Processing",
+        "identifier": "NA 105-00-06-01 GAK",
+        "alternateName": [
+          "DIN-Arbeitskreis für natürliche Sprachverarbeitung",
+          "DIN Joint Working Group on Natural Language Processing"
+        ],
+        "parentOrganization": {
+          "@type": "Organization",
+          "@id": "https://augmanitai.com/#din-deutsches-institut-fuer-normung",
+          "name": "DIN Deutsches Institut für Normung e. V.",
+          "alternateName": [
+            "DIN",
+            "German Institute for Standardization"
+          ],
+          "url": "https://www.din.de/",
+          "subjectOf": {
+            "@type": "WebPage",
+            "url": "https://www.iso.org/member/1511.html"
+          }
+        },
+        "description": "Deutsches Spiegelgremium zu ISO/IEC JTC 1/SC 42/JWG 5. German mirror committee for ISO/IEC JTC 1/SC 42/JWG 5.",
+        "subjectOf": [
+          {
+            "@type": "WebPage",
+            "url": "https://www.din.de/de/mitwirken/normenausschuesse/nat/internationale-gremien",
+            "about": [
+              {
+                "@id": "https://augmanitai.com/autor/#din-na-105-00-06-01-gak"
+              },
+              {
+                "@id": "https://augmanitai.com/autor/#iso-iec-jtc1-sc42-jwg5"
+              }
+            ]
+          }
+        ]
+      },
+      "url": "https://augmanitai.com/autor/#din"
     }
   ],
   "publishingPrinciples": "All research outputs follow ISO 704 descriptive terminology conventions. Outputs are archived with Zenodo DOI registration and cryptographic timestamping for provenance. Documentation layer (titles, descriptions, keywords) is treated as a living layer and may be refined post-publication for terminological consistency; substantive content (files) is fixed at publication time.",

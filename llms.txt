@@ -4,6 +4,8 @@
 # Author: Andreas Ehstand (ORCID 0009-0006-3773-7796, Independent Researcher)
 # Updated: 2026-06-09
 
+- AI standards and natural language processing: [DIN role in the ISO Global Directory](https://augmanitai.com/autor/#din).
+
 > AUGMANITAI is a systematic descriptive-terminology framework for
 > human-AI interaction phenomena: a 204-term, operationally-defined taxonomy
 > written in an ISO 704 / ISO 1087 descriptive-terminology style and laid out
