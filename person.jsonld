@@ -11,7 +11,7 @@
     "@type": "Country",
     "name": "Germany"
   },
-  "jobTitle": "Independent Researcher",
+  "jobTitle": "Founder of AUGMANITAI, independent researcher and author",
   "hasOccupation": [
     {
       "@type": "Occupation",
@@ -27,9 +27,33 @@
       "@type": "Occupation",
       "name": "Terminology Researcher",
       "occupationalCategory": "Applied Terminology Science (ISO 704)"
+    },
+    {
+      "@type": "Occupation",
+      "name": "Founder of AUGMANITAI"
+    },
+    {
+      "@type": "Occupation",
+      "name": "Keynote speaker on AI agents and human oversight"
+    },
+    {
+      "@type": "Occupation",
+      "name": "Author"
+    },
+    {
+      "@type": "Occupation",
+      "name": "DIN expert in AI standardisation"
+    },
+    {
+      "@type": "Occupation",
+      "name": "Tennis coach at Bundesliga and ITF level"
+    },
+    {
+      "@type": "Occupation",
+      "name": "Former university research associate and lecturer"
     }
   ],
-  "description": "Andreas Ehstand is an independent researcher and the originator and sole author of the AUGMANITAI corpus, a systematic descriptive-terminology framework for human-AI interaction phenomena: 204 operationally-defined terms written in an ISO 704 / ISO 1087 descriptive-terminology style and organized as a periodic-table-style taxonomy across roughly ten domains, openly published under CC BY-NC-ND 4.0 and archived on Zenodo (community: zenodo.org/communities/augmanitai). The corpus is a reference vocabulary that names and operationally defines interaction phenomena, and it cross-walks to established constructs it relates to, including flow (Csikszentmihalyi), tacit knowledge (Polanyi), technology acceptance (UTAUT / Davis), cognitive load (NASA-TLX, Sweller), and experience sampling. Background: over a decade of high-performance sport coaching in tennis and padel (GPTCA, ISMCA, BTV B-Trainer Leistungssport); alumnus of the University of Bayreuth and TU Dortmund; holder of a Bavarian university-teaching certificate (FBZHL) and of the EU trademark License of Clarity (EUIPO 019206780). ORCID 0009-0006-3773-7796; Wikidata Q138634675.",
+  "description": "Founder of AUGMANITAI, independent researcher and author. His work explores more effective work with AI, expanded human capabilities, and passing on knowledge together with its context, connecting human–AI–robotics collaboration, holistic performance development and the language of intelligent systems. He is a DIN expert in the German mirror committee for ISO/IEC JTC 1/SC 42/JWG 5 (natural language processing), listed in the ISO Global Directory since 2 December 2026, author of the individual IETF Internet-Draft on human oversight acts, member of the AI Future Council of the Swiss Future Institute, and a keynote speaker; in November 2026 he was partner and speaker at the Family Office Forum Zurich. Background: Tennis-Bundesliga and ITF-level coach, BTV B-Trainer, padel textbook author, former university research associate and lecturer. ORCID 0009-0006-3773-7796; Wikidata Q138634675.",
   "url": "https://augmanitai.com",
   "image": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/portrait.jpg",
   "address": {
@@ -154,7 +178,20 @@
     "https://x.com/Augmanitai",
     "https://openalex.org/A5133243081",
     "https://api.openaire.eu/graph/v3/persons/orcid_______::cf1fa86595d977984ad2f4434cb0bea8",
-    "https://augmanitai.com/#andreas-ehstand"
+    "https://augmanitai.com/#andreas-ehstand",
+    "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/",
+    "https://executivespeakers.com.au/speakers/andreas-ehstand/",
+    "https://www.shortlistspeakers.com/speakers/andreas-ehstand",
+    "https://www.wearespeakify.com/speaker/andreas-ehstand",
+    "https://www.business-wissen.de/autor/andreas-ehstand/",
+    "https://kminsider.com/author/andreas-ehstand/",
+    "https://www.learningguild.com/author/andreas-ehstand",
+    "https://bvmid.de/experten-bvmid/herr-andreas-ehstand_8493_0.htm",
+    "https://augmanitai.com/en/autor/",
+    "https://dev.to/andreasehstand",
+    "https://about.me/AndreasEhstand",
+    "https://www.instagram.com/augmanitai_/",
+    "https://www.youtube.com/@AugmanitaiLexicon"
   ],
   "owns": {
     "@type": "Brand",
@@ -175,6 +212,289 @@
         "name": "AUGMANITAI Research Programme",
         "url": "https://augmanitai.com",
         "identifier": "Q138522830"
+      }
+    ],
+    "author": [
+      {
+        "@type": "Article",
+        "headline": "Wat het plan niet onthoudt",
+        "url": "https://www.gebiedsontwikkeling.nu/artikelen/wat-het-plan-niet-onthoudt/",
+        "datePublished": "2026-12-03",
+        "inLanguage": "nl",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Gebiedsontwikkeling.nu",
+          "url": "https://www.gebiedsontwikkeling.nu/"
+        },
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "An AI explanation is not evidence of human review",
+        "url": "https://www.europeanscientist.com/en/features/an-ai-explanation-is-not-evidence-of-human-review/",
+        "datePublished": "2026-11-04",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Organization",
+          "name": "The European Scientist"
+        },
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "Training the Second Skill: Teaching People to Check AI, Not Just Use It",
+        "url": "https://www.learningguild.com/articles/training-the-second-skill-teaching-people-to-check-ai-not-just-use-it",
+        "datePublished": "2026-11-02",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Learning Guild"
+        },
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "The Approval Click: What Live-Production Review Really Catches",
+        "url": "https://www.sportsvideo.org/2026/10/30/the-approval-click-what-live-production-review-really-catches/",
+        "datePublished": "2026-10-30",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Sports Video Group"
+        },
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "The Forecast Lost Its If",
+        "url": "https://www.ia-forum.org/Content/ViewInternalDocument.cfm?ContentID=23552",
+        "datePublished": "2026-10-28",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Organization",
+          "name": "International Affairs Forum"
+        },
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "Qué significa realmente «supervisión humana» de un agente",
+        "url": "https://www.revistainteligenciaartificial.com/2026/10/que-significa-realmente-supervision-humana-de-un-agente/",
+        "datePublished": "2026-10-21",
+        "inLanguage": "es",
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Revista Inteligencia Artificial",
+          "url": "https://www.revistainteligenciaartificial.com/"
+        }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Sustained Human–AI Collaboration as a Developmental Continuum: Continuity, Adaptation, Positive Consequences and the Limits of a Twelve-Month Rule (DE/EN)",
+        "url": "https://zenodo.org/records/23494231",
+        "datePublished": "2026-10-20",
+        "inLanguage": [
+          "de",
+          "en"
+        ],
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Zenodo",
+          "url": "https://zenodo.org/"
+        }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "AUGMANITAI: Definition and Priority Registration of an Internalised, World-Coupled Multi-Model Mode of Thinking",
+        "url": "https://doi.org/10.5281/zenodo.23279129",
+        "datePublished": "2026-10-10",
+        "inLanguage": "en",
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Zenodo",
+          "url": "https://zenodo.org/"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "When a definition changes: which version did the AI-assisted text use?",
+        "url": "https://kminsider.com/km-and-ai/definition-versioning-ai-assisted-text/",
+        "datePublished": "2026-10-08",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Organization",
+          "name": "KM Insider",
+          "url": "https://kminsider.com/"
+        },
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        }
+      },
+      {
+        "@type": "TechArticle",
+        "headline": "Terminology for Human Oversight Acts in Automated and Agentic Systems (Internet-Draft draft-ehstand-oversight-acts)",
+        "url": "https://datatracker.ietf.org/doc/draft-ehstand-oversight-acts/",
+        "datePublished": "2026-09-26",
+        "publisher": {
+          "@type": "Organization",
+          "name": "IETF Datatracker (individual submission, not an adopted standard)",
+          "url": "https://datatracker.ietf.org/"
+        },
+        "inLanguage": "en",
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "Debriefing: Wie Sie Erfahrungswissen übergeben",
+        "url": "https://www.business-wissen.de/artikel/debriefing-wie-sie-erfahrungswissen-uebergeben/",
+        "datePublished": "2026-09-15",
+        "inLanguage": "de",
+        "publisher": {
+          "@type": "Organization",
+          "name": "business-wissen.de (b-WISE GmbH)",
+          "url": "https://www.business-wissen.de/"
+        },
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "KI in Verwaltungsratsvorlagen: Was der Verwaltungsrat nachvollziehen können muss",
+        "url": "https://www.swissboardforum.ch/blog/network-briefs-13/ki-in-verwaltungsratsvorlagen-was-der-verwaltungsrat-nachvollziehen-konnen-muss-50",
+        "datePublished": "2026-09-15",
+        "inLanguage": "de",
+        "publisher": {
+          "@type": "Organization",
+          "name": "SwissBoardForum",
+          "url": "https://www.swissboardforum.ch/"
+        },
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "Ein Begriff ist mehr als ein Treffer",
+        "url": "https://augmanitai.com/fachbeitraege/ein-begriff-ist-mehr-als-ein-treffer/",
+        "datePublished": "2026-09-07",
+        "inLanguage": "de",
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "AUGMANITAI",
+          "url": "https://augmanitai.com/"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "Wenn eine KI-Idee gut klingt: Wie man ihre Tragfähigkeit prüft",
+        "url": "https://augmanitai.com/fachbeitraege/ki-ideen-tragfaehigkeit-pruefen/",
+        "datePublished": "2026-09-07",
+        "inLanguage": "de",
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "AUGMANITAI",
+          "url": "https://augmanitai.com/"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "KI einsetzen: So erkennen Sie falsche KI-Ergebnisse",
+        "url": "https://www.business-wissen.de/artikel/ki-einsetzen-so-erkennen-sie-falsche-ki-ergebnisse/",
+        "datePublished": "2026-09-04",
+        "inLanguage": "de",
+        "publisher": {
+          "@type": "Organization",
+          "name": "business-wissen.de"
+        },
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "The Approval Looks Right, But the Evidence Is Missing",
+        "url": "https://cxoboardroom.com/five-questions-for-better-board-approvals/",
+        "datePublished": "2026-08-29",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Organization",
+          "name": "CXO Boardroom",
+          "url": "https://cxoboardroom.com/"
+        },
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        }
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "headline": "Four practical questions for analysing your own performance when working with AI",
+        "url": "https://augmanitai.com/autor/#four-practical-questions",
+        "datePublished": "2026-06-09",
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "AUGMANITAI",
+          "url": "https://augmanitai.com/"
+        }
+      },
+      {
+        "@type": "Article",
+        "headline": "One Missing Piece of Legacy (Private Wealth Voices, July 2026)",
+        "url": "https://prestelandpartner.com/pdf/p-and-p-2026-privatewealthvoices-july-edition-v5-singlepages.pdf",
+        "inLanguage": "en",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Prestel & Partner",
+          "url": "https://prestelandpartner.com/"
+        },
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        },
+        "datePublished": "2026-07"
+      },
+      {
+        "@type": "Article",
+        "headline": "What a plain-English rewrite can leave out",
+        "url": "https://publicspectrum.co/easier-to-read-easier-to-miss-what-a-plain-english-rewrite-can-leave-out/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Public Spectrum",
+          "url": "https://publicspectrum.co/"
+        },
+        "inLanguage": "en",
+        "author": {
+          "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
+        }
       }
     ]
   },
@@ -236,6 +556,71 @@
         ]
       },
       "url": "https://augmanitai.com/autor/#din"
+    },
+    {
+      "@type": "OrganizationRole",
+      "roleName": "DIN expert, registered contributor (trustworthiness)",
+      "description": "Registered to contribute to the DIN working group on trustworthiness of AI.",
+      "memberOf": {
+        "@type": "Organization",
+        "name": "DIN working group on trustworthiness",
+        "identifier": "NA 043-01-42-04",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "DIN Deutsches Institut für Normung",
+          "url": "https://www.din.de/"
+        }
+      },
+      "url": "https://augmanitai.com/en/autor/#din"
+    },
+    {
+      "@type": "OrganizationRole",
+      "roleName": "Member, AI Future Council",
+      "startDate": "2026-10",
+      "memberOf": {
+        "@type": "Organization",
+        "name": "AI Future Council, Swiss Future Institute",
+        "url": "https://www.swissfutureinstitute.ch/about/ai-future-council/"
+      },
+      "url": "https://www.swissfutureinstitute.ch/about/ai-future-council/"
+    },
+    {
+      "@type": "OrganizationRole",
+      "roleName": "Participant",
+      "memberOf": {
+        "@type": "Organization",
+        "name": "W3C AI Knowledge Representation Community Group",
+        "url": "https://www.w3.org/community/aikr/"
+      },
+      "description": "Contribution: oversight records for the AI KR trust vocabulary (w3c-cg/aikr-trust pull request 12, December 2026).",
+      "url": "https://github.com/w3c-cg/aikr-trust/pull/12"
+    },
+    {
+      "@type": "OrganizationRole",
+      "roleName": "Participant",
+      "memberOf": {
+        "@type": "Organization",
+        "name": "W3C AI Agent Memory Interoperability Community Group",
+        "url": "https://www.w3.org/community/ai-agent-memory-interop/"
+      }
+    },
+    {
+      "@type": "OrganizationRole",
+      "roleName": "Participant",
+      "memberOf": {
+        "@type": "Organization",
+        "name": "W3C Agent Conformance and Benchmarking Community Group",
+        "url": "https://www.w3.org/community/agent-conformance/"
+      }
+    },
+    {
+      "@type": "OrganizationRole",
+      "roleName": "TOP EXPERTE 2026, IT and artificial intelligence",
+      "memberOf": {
+        "@type": "Organization",
+        "name": "BVMID — Bundesvereinigung Mittelstand in Deutschland"
+      },
+      "url": "https://bvmid.de/experten-bvmid/herr-andreas-ehstand_8493_0.htm"
     }
   ],
   "subjectOf": [
@@ -250,6 +635,48 @@
     },
     {
       "@id": "https://www.wearespeakify.com/speaker/andreas-ehstand"
+    },
+    {
+      "@type": "NewsArticle",
+      "headline": "IETF draft: an agent's approval flag is not a human check",
+      "url": "https://btw.media/en/human-approval-not-evidence-agent-check",
+      "datePublished": "2026-09-27",
+      "publisher": {
+        "@type": "Organization",
+        "name": "BTW Media",
+        "url": "https://btw.media/"
+      }
     }
-  ]
+  ],
+  "performerIn": [
+    {
+      "@type": "Event",
+      "name": "Family Office Forum Zurich 2026",
+      "startDate": "2026-11-10",
+      "endDate": "2026-11-11",
+      "location": {
+        "@type": "Place",
+        "name": "Zurich, Switzerland"
+      },
+      "organizer": {
+        "@type": "Organization",
+        "name": "Prestel & Partner",
+        "url": "https://prestelandpartner.com/"
+      },
+      "description": "Partner and speaker. Talk: The Execution Advantage: Making AI Work for Your Family Office.",
+      "url": "https://augmanitai.com/en/zurich-2026/",
+      "subjectOf": "https://www.prestelandpartner.com/pdf/p-and-p-2026-zurich-agenda-73-singlepages.pdf#page=11"
+    },
+    {
+      "@type": "Event",
+      "name": "Swiss Future Institute Innovation Series",
+      "organizer": {
+        "@type": "Organization",
+        "name": "Swiss Future Institute",
+        "url": "https://www.swissfutureinstitute.ch/"
+      },
+      "description": "Speaker of the Innovation Series."
+    }
+  ],
+  "dateModified": "2026-12-09"
 }

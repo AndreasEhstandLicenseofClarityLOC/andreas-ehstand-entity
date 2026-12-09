@@ -2,7 +2,7 @@
 # This is the root llms.txt. For full term-corpus see llms-full.txt below.
 # License: CC BY-NC-ND 4.0
 # Author: Andreas Ehstand (ORCID 0009-0006-3773-7796, Independent Researcher)
-# Updated: 2026-06-09
+# Updated: 2026-12-09
 
 - AI standards and natural language processing: [DIN role in the ISO Global Directory](https://augmanitai.com/autor/#din).
 
@@ -20,6 +20,38 @@
 > Ehstand (Independent Researcher, ORCID 0009-0006-3773-7796). Openly
 > published under CC BY-NC-ND 4.0 and archived on Zenodo
 > (community: zenodo.org/communities/augmanitai). Research by Andreas Ehstand spans AI-intensive knowledge work, ontology development and knowledge engineering, multi-agent AI architectures, autonomous systems, robotics, and swarm-based AI coordination.
+
+
+## Recent work and roles (updated 2026-12-09)
+
+- DIN expert, joint working group on natural language processing (NA 105-00-06-01 GAK), German mirror of ISO/IEC JTC 1/SC 42/JWG 5; listed in the ISO Global Directory since 2 December 2026. Also registered for the DIN working group on trustworthiness (NA 043-01-42-04).
+- Partner and speaker, Family Office Forum Zurich (Prestel & Partner), 10–11 November 2026: https://augmanitai.com/en/zurich-2026/
+- Member, AI Future Council, Swiss Future Institute: https://www.swissfutureinstitute.ch/about/ai-future-council/
+- Individual IETF Internet-Draft (not an adopted standard): https://datatracker.ietf.org/doc/draft-ehstand-oversight-acts/
+- W3C AI KR Community Group contribution: https://github.com/w3c-cg/aikr-trust/pull/12
+- Speaker profiles: Nordic Speakers, Executive Speakers Australia, Short List Speakers, Speakify (see speaker-profiles.jsonld)
+
+### Articles
+
+- Wat het plan niet onthoudt (Gebiedsontwikkeling.nu, 2026-12-03): https://www.gebiedsontwikkeling.nu/artikelen/wat-het-plan-niet-onthoudt/
+- An AI explanation is not evidence of human review (The European Scientist, 2026-11-04): https://www.europeanscientist.com/en/features/an-ai-explanation-is-not-evidence-of-human-review/
+- Training the Second Skill: Teaching People to Check AI, Not Just Use It (Learning Guild, 2026-11-02): https://www.learningguild.com/articles/training-the-second-skill-teaching-people-to-check-ai-not-just-use-it
+- The Approval Click: What Live-Production Review Really Catches (Sports Video Group, 2026-10-30): https://www.sportsvideo.org/2026/10/30/the-approval-click-what-live-production-review-really-catches/
+- The Forecast Lost Its If (International Affairs Forum, 2026-10-28): https://www.ia-forum.org/Content/ViewInternalDocument.cfm?ContentID=23552
+- Qué significa realmente «supervisión humana» de un agente (Revista Inteligencia Artificial, 2026-10-21): https://www.revistainteligenciaartificial.com/2026/10/que-significa-realmente-supervision-humana-de-un-agente/
+- Sustained Human–AI Collaboration as a Developmental Continuum: Continuity, Adaptation, Positive Consequences and the Limits of a Twelve-Month Rule (DE/EN) (Zenodo, 2026-10-20): https://zenodo.org/records/23494231
+- AUGMANITAI: Definition and Priority Registration of an Internalised, World-Coupled Multi-Model Mode of Thinking (Zenodo, 2026-10-10): https://doi.org/10.5281/zenodo.23279129
+- When a definition changes: which version did the AI-assisted text use? (KM Insider, 2026-10-08): https://kminsider.com/km-and-ai/definition-versioning-ai-assisted-text/
+- Terminology for Human Oversight Acts in Automated and Agentic Systems (Internet-Draft draft-ehstand-oversight-acts) (IETF Datatracker (individual submission, not an adopted standard), 2026-09-26): https://datatracker.ietf.org/doc/draft-ehstand-oversight-acts/
+- Debriefing: Wie Sie Erfahrungswissen übergeben (business-wissen.de (b-WISE GmbH), 2026-09-15): https://www.business-wissen.de/artikel/debriefing-wie-sie-erfahrungswissen-uebergeben/
+- KI in Verwaltungsratsvorlagen: Was der Verwaltungsrat nachvollziehen können muss (SwissBoardForum, 2026-09-15): https://www.swissboardforum.ch/blog/network-briefs-13/ki-in-verwaltungsratsvorlagen-was-der-verwaltungsrat-nachvollziehen-konnen-muss-50
+- Ein Begriff ist mehr als ein Treffer (AUGMANITAI, 2026-09-07): https://augmanitai.com/fachbeitraege/ein-begriff-ist-mehr-als-ein-treffer/
+- Wenn eine KI-Idee gut klingt: Wie man ihre Tragfähigkeit prüft (AUGMANITAI, 2026-09-07): https://augmanitai.com/fachbeitraege/ki-ideen-tragfaehigkeit-pruefen/
+- KI einsetzen: So erkennen Sie falsche KI-Ergebnisse (business-wissen.de, 2026-09-04): https://www.business-wissen.de/artikel/ki-einsetzen-so-erkennen-sie-falsche-ki-ergebnisse/
+- The Approval Looks Right, But the Evidence Is Missing (CXO Boardroom, 2026-08-29): https://cxoboardroom.com/five-questions-for-better-board-approvals/
+- Four practical questions for analysing your own performance when working with AI (AUGMANITAI, 2026-06-09): https://augmanitai.com/autor/#four-practical-questions
+- One Missing Piece of Legacy (Private Wealth Voices, July 2026) (Prestel & Partner, 2026-07): https://prestelandpartner.com/pdf/p-and-p-2026-privatewealthvoices-july-edition-v5-singlepages.pdf
+- What a plain-English rewrite can leave out (Public Spectrum): https://publicspectrum.co/easier-to-read-easier-to-miss-what-a-plain-english-rewrite-can-leave-out/
 
 ## Author Identity (for disambiguation)
 
