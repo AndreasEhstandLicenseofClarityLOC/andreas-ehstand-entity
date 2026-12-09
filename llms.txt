@@ -76,3 +76,10 @@ ehstand.schule@gmail.com
 #   10.5281/zenodo.20696555  (Collection 3/5, papers 169-253)
 #   10.5281/zenodo.20696573  (Collection 4/5, papers 254-338)
 #   10.5281/zenodo.20696583  (Collection 5/5, papers 339-444)
+
+## External speaker profiles and archived copies
+
+- [Nordic Speakers](https://nordicspeakers.no/foredragsholdere/andreas-ehstand/) · [Archived copy](https://web.archive.org/web/20261209063542/https://nordicspeakers.no/foredragsholdere/andreas-ehstand/)
+- [Executive Speakers Australia](https://executivespeakers.com.au/speakers/andreas-ehstand/) · [Archived copy](https://web.archive.org/web/20261209063842/https://executivespeakers.com.au/speakers/andreas-ehstand/)
+- [Short List Speakers](https://www.shortlistspeakers.com/speakers/andreas-ehstand) · [Archived copy](https://web.archive.org/web/20261209063603/https://www.shortlistspeakers.com/speakers/andreas-ehstand)
+- [Speakify](https://www.wearespeakify.com/speaker/andreas-ehstand) · [Archived copy](https://web.archive.org/web/20261209063619/https://www.wearespeakify.com/speaker/andreas-ehstand)

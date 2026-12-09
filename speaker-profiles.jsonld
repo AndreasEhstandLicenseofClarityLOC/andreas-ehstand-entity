@@ -1,0 +1,181 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://augmanitai.com/#andreas-ehstand",
+      "name": "Andreas Ehstand",
+      "sameAs": [
+        "https://orcid.org/0009-0006-3773-7796"
+      ],
+      "subjectOf": [
+        {
+          "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/"
+        },
+        {
+          "@id": "https://executivespeakers.com.au/speakers/andreas-ehstand/"
+        },
+        {
+          "@id": "https://www.shortlistspeakers.com/speakers/andreas-ehstand"
+        },
+        {
+          "@id": "https://www.wearespeakify.com/speaker/andreas-ehstand"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://nordicspeakers.no/#organization",
+      "name": "Nordic Speakers",
+      "url": "https://nordicspeakers.no/"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/",
+      "url": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/",
+      "name": "Andreas Ehstand | Nordic Speakers",
+      "mainEntity": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "publisher": {
+        "@id": "https://nordicspeakers.no/#organization"
+      },
+      "inLanguage": "no",
+      "archivedAt": "https://web.archive.org/web/20261209063542/https://nordicspeakers.no/foredragsholdere/andreas-ehstand/",
+      "hasPart": [
+        {
+          "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/de-sterkeste-ki-brukerne/"
+        },
+        {
+          "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/hvem-har-egentlig-godkjent/"
+        },
+        {
+          "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/ki-agenter-i-teamet/"
+        },
+        {
+          "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/fra-ki-ide-til-forste-utproving/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://executivespeakers.com.au/#organization",
+      "name": "Executive Speakers Australia",
+      "url": "https://executivespeakers.com.au/"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://executivespeakers.com.au/speakers/andreas-ehstand/",
+      "url": "https://executivespeakers.com.au/speakers/andreas-ehstand/",
+      "name": "Andreas Ehstand | Executive Speakers Australia",
+      "mainEntity": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "publisher": {
+        "@id": "https://executivespeakers.com.au/#organization"
+      },
+      "inLanguage": "en",
+      "archivedAt": "https://web.archive.org/web/20261209063842/https://executivespeakers.com.au/speakers/andreas-ehstand/"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.shortlistspeakers.com/#organization",
+      "name": "Short List Speakers",
+      "url": "https://www.shortlistspeakers.com/"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://www.shortlistspeakers.com/speakers/andreas-ehstand",
+      "url": "https://www.shortlistspeakers.com/speakers/andreas-ehstand",
+      "name": "Andreas Ehstand | Short List Speakers",
+      "mainEntity": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "publisher": {
+        "@id": "https://www.shortlistspeakers.com/#organization"
+      },
+      "inLanguage": "en",
+      "archivedAt": "https://web.archive.org/web/20261209063603/https://www.shortlistspeakers.com/speakers/andreas-ehstand"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.wearespeakify.com/#organization",
+      "name": "Speakify",
+      "url": "https://www.wearespeakify.com/"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://www.wearespeakify.com/speaker/andreas-ehstand",
+      "url": "https://www.wearespeakify.com/speaker/andreas-ehstand",
+      "name": "Andreas Ehstand | Speakify",
+      "mainEntity": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "publisher": {
+        "@id": "https://www.wearespeakify.com/#organization"
+      },
+      "inLanguage": "en",
+      "archivedAt": "https://web.archive.org/web/20261209063619/https://www.wearespeakify.com/speaker/andreas-ehstand"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/de-sterkeste-ki-brukerne/",
+      "name": "De sterkeste KI-brukerne",
+      "url": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/de-sterkeste-ki-brukerne/",
+      "inLanguage": "no",
+      "genre": "Talk description",
+      "about": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "isPartOf": {
+        "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/"
+      },
+      "archivedAt": "https://web.archive.org/web/20261209063541/https://nordicspeakers.no/foredragsholdere/andreas-ehstand/de-sterkeste-ki-brukerne/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/hvem-har-egentlig-godkjent/",
+      "name": "Hvem har egentlig godkjent?",
+      "url": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/hvem-har-egentlig-godkjent/",
+      "inLanguage": "no",
+      "genre": "Talk description",
+      "about": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "isPartOf": {
+        "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/"
+      },
+      "archivedAt": "https://web.archive.org/web/20261209063601/https://nordicspeakers.no/foredragsholdere/andreas-ehstand/hvem-har-egentlig-godkjent/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/ki-agenter-i-teamet/",
+      "name": "KI-agenter i teamet",
+      "url": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/ki-agenter-i-teamet/",
+      "inLanguage": "no",
+      "genre": "Talk description",
+      "about": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "isPartOf": {
+        "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/"
+      },
+      "archivedAt": "https://web.archive.org/web/20261209063858/https://nordicspeakers.no/foredragsholdere/andreas-ehstand/ki-agenter-i-teamet/"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/fra-ki-ide-til-forste-utproving/",
+      "name": "Fra KI-idé til første utprøving",
+      "url": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/fra-ki-ide-til-forste-utproving/",
+      "inLanguage": "no",
+      "genre": "Course description",
+      "about": {
+        "@id": "https://augmanitai.com/#andreas-ehstand"
+      },
+      "isPartOf": {
+        "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/"
+      },
+      "archivedAt": "https://web.archive.org/web/20261209063917/https://nordicspeakers.no/foredragsholdere/andreas-ehstand/fra-ki-ide-til-forste-utproving/"
+    }
+  ]
+}

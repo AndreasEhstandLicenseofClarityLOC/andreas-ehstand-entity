@@ -237,5 +237,19 @@
       },
       "url": "https://augmanitai.com/autor/#din"
     }
+  ],
+  "subjectOf": [
+    {
+      "@id": "https://nordicspeakers.no/foredragsholdere/andreas-ehstand/"
+    },
+    {
+      "@id": "https://executivespeakers.com.au/speakers/andreas-ehstand/"
+    },
+    {
+      "@id": "https://www.shortlistspeakers.com/speakers/andreas-ehstand"
+    },
+    {
+      "@id": "https://www.wearespeakify.com/speaker/andreas-ehstand"
+    }
   ]
 }
