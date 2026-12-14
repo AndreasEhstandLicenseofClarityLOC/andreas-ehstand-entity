@@ -495,6 +495,54 @@
         "author": {
           "@id": "https://andreasehstandlicenseofclarityloc.github.io/andreas-ehstand-entity/#person"
         }
+      },
+      {
+        "@type": "TechArticle",
+        "@id": "https://datatracker.ietf.org/doc/draft-ehstand-memory-association-tests/00/",
+        "name": "Testing Association Preservation in Agent Memory Transfers",
+        "identifier": "draft-ehstand-memory-association-tests-00",
+        "url": "https://datatracker.ietf.org/doc/draft-ehstand-memory-association-tests/00/",
+        "datePublished": "2026-12-14",
+        "inLanguage": "en",
+        "version": "00",
+        "genre": "IETF Internet-Draft (individual submission)",
+        "creativeWorkStatus": "Active individual Internet-Draft"
+      },
+      {
+        "@type": "TechArticle",
+        "@id": "https://datatracker.ietf.org/doc/draft-ehstand-review-evidence-profile/00/",
+        "name": "A Profile for Resolving Evidence of Human Checks",
+        "identifier": "draft-ehstand-review-evidence-profile-00",
+        "url": "https://datatracker.ietf.org/doc/draft-ehstand-review-evidence-profile/00/",
+        "datePublished": "2026-12-14",
+        "inLanguage": "en",
+        "version": "00",
+        "genre": "IETF Internet-Draft (individual submission)",
+        "creativeWorkStatus": "Active individual Internet-Draft"
+      },
+      {
+        "@type": "TechArticle",
+        "@id": "https://datatracker.ietf.org/doc/draft-ehstand-semantic-continuity/00/",
+        "name": "Evaluating Versioned Term Bindings at Agent Handoff",
+        "identifier": "draft-ehstand-semantic-continuity-00",
+        "url": "https://datatracker.ietf.org/doc/draft-ehstand-semantic-continuity/00/",
+        "datePublished": "2026-12-14",
+        "inLanguage": "en",
+        "version": "00",
+        "genre": "IETF Internet-Draft (individual submission)",
+        "creativeWorkStatus": "Active individual Internet-Draft"
+      },
+      {
+        "@type": "TechArticle",
+        "@id": "https://datatracker.ietf.org/doc/draft-ehstand-human-ai-performance-evidence/00/",
+        "name": "Evidence for Human-AI Task Performance Claims",
+        "identifier": "draft-ehstand-human-ai-performance-evidence-00",
+        "url": "https://datatracker.ietf.org/doc/draft-ehstand-human-ai-performance-evidence/00/",
+        "datePublished": "2026-12-14",
+        "inLanguage": "en",
+        "version": "00",
+        "genre": "IETF Internet-Draft (individual submission)",
+        "creativeWorkStatus": "Active individual Internet-Draft"
       }
     ]
   },
@@ -621,6 +669,24 @@
         "name": "BVMID — Bundesvereinigung Mittelstand in Deutschland"
       },
       "url": "https://bvmid.de/experten-bvmid/herr-andreas-ehstand_8493_0.htm"
+    },
+    {
+      "@type": "OrganizationRole",
+      "@id": "https://augmanitai.com/autor/#w3c-hai-teams",
+      "roleName": "Chair",
+      "startDate": "2026-12-14",
+      "memberOf": {
+        "@type": "Organization",
+        "@id": "https://www.w3.org/community/hai-teams/",
+        "name": "Persistent Human–AI Teams on the Web Community Group",
+        "url": "https://www.w3.org/community/hai-teams/"
+      },
+      "url": "https://www.w3.org/community/hai-teams/participants",
+      "subjectOf": {
+        "@type": "WebPage",
+        "@id": "https://www.w3.org/community/hai-teams/participants",
+        "url": "https://www.w3.org/community/hai-teams/participants"
+      }
     }
   ],
   "subjectOf": [
@@ -678,5 +744,5 @@
       "description": "Speaker of the Innovation Series."
     }
   ],
-  "dateModified": "2026-12-09"
+  "dateModified": "2026-12-14"
 }
