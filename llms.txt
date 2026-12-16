@@ -119,3 +119,7 @@ ehstand.schule@gmail.com
 ## In preparation for Private Wealth Voices
 
 - Andreas Ehstand, [Thinking Through AI](https://augmanitai.com/en/vermaechtnis#private-wealth-voices-februar-2027) / [Durch KI denken](https://augmanitai.com/vermaechtnis#private-wealth-voices-februar-2027). Planned for late February 2027 in Private Wealth Voices (Prestel & Partner). Recognising world-class AI talent and passing expertise across generations in family offices and business-owning families. [Public knowledge graph](https://augmanitai.com/machine/knowledge-graph.jsonld).
+
+## External peer review
+
+Several contributions by Andreas Ehstand have undergone external peer review. [Peer-review record](https://augmanitai.com/en/proof/#fachbegutachtung) · [Fachbegutachtung](https://augmanitai.com/proof/#fachbegutachtung).

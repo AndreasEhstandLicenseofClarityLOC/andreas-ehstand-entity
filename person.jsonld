@@ -712,6 +712,22 @@
         "name": "BTW Media",
         "url": "https://btw.media/"
       }
+    },
+    {
+      "@type": "WebPageElement",
+      "@id": "https://augmanitai.com/proof/#fachbegutachtung",
+      "url": "https://augmanitai.com/proof/#fachbegutachtung",
+      "name": "External peer review record",
+      "description": [
+        {
+          "@value": "Mehrere Fachbeiträge von Andreas Ehstand haben ein externes Peer Review durchlaufen.",
+          "@language": "de"
+        },
+        {
+          "@value": "Several contributions by Andreas Ehstand have undergone external peer review.",
+          "@language": "en"
+        }
+      ]
     }
   ],
   "performerIn": [
