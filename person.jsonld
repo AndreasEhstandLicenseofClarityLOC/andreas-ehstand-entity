@@ -543,6 +543,138 @@
         "version": "00",
         "genre": "IETF Internet-Draft (individual submission)",
         "creativeWorkStatus": "Active individual Internet-Draft"
+      },
+      {
+        "@id": "https://doi.org/10.5281/zenodo.22215499",
+        "@type": "ScholarlyArticle",
+        "name": "The Fifth Stage: Recursive Cognitive Externalization as the Next Stage of Human Cognitive Evolution (Republication of the 20 February 2026 Abstract)",
+        "url": "https://doi.org/10.5281/zenodo.22215499",
+        "sameAs": "https://openalex.org/W7204779260",
+        "isBasedOn": {
+          "@id": "https://doi.org/10.5281/zenodo.18709637"
+        },
+        "about": {
+          "@type": "DefinedTerm",
+          "@id": "https://augmanitai.com/initiative/#ace",
+          "name": "Architectural Cognitive Externalization",
+          "alternateName": [
+            "The Fifth Stage (Andreas Ehstand)",
+            "Die fünfte Stufe nach Andreas Ehstand"
+          ],
+          "termCode": "ACE",
+          "url": "https://augmanitai.com/initiative/#fifth-stage",
+          "description": [
+            {
+              "@value": "Andreas Ehstand proposes a fifth stage of human cognitive development. His hypothesis is that AI can help describe how a person thinks in enough detail for others to apply that approach to new tasks. He calls this Architectural Cognitive Externalization (ACE).",
+              "@language": "en"
+            },
+            {
+              "@value": "Andreas Ehstand schlägt eine fünfte Stufe der menschlichen kognitiven Entwicklung vor. Seine These ist, dass sich mit KI die Denkweise eines Menschen so genau beschreiben lässt, dass andere sie auf neue Aufgaben übertragen können. Er nennt das Architectural Cognitive Externalization (ACE).",
+              "@language": "de"
+            }
+          ],
+          "subjectOf": [
+            {
+              "@id": "https://doi.org/10.5281/zenodo.22215499"
+            },
+            {
+              "@id": "https://augmanitai.com/initiative/#fifth-stage"
+            },
+            {
+              "@id": "https://augmanitai.com/initiative/en/#fifth-stage"
+            }
+          ]
+        },
+        "identifier": {
+          "@type": "PropertyValue",
+          "propertyID": "DOI",
+          "value": "10.5281/zenodo.22215499"
+        }
+      },
+      {
+        "@id": "https://augmanitai.com/initiative/#fifth-stage",
+        "@type": "Article",
+        "url": "https://augmanitai.com/initiative/#fifth-stage",
+        "headline": "Die fünfte Stufe nach Andreas Ehstand",
+        "name": "Die fünfte Stufe nach Andreas Ehstand",
+        "inLanguage": "de",
+        "about": [
+          {
+            "@id": "https://augmanitai.com/initiative/#ace"
+          },
+          {
+            "@id": "https://augmanitai.com/initiative/#augmanitai-denkweise",
+            "@type": "DefinedTerm",
+            "name": "Augmanitai",
+            "description": [
+              {
+                "@value": "Andreas Ehstand uses Augmanitai to describe a new kind of person who lives in a lasting, reciprocal symbiosis with AI.",
+                "@language": "en"
+              },
+              {
+                "@value": "Augmanitai nennt Andreas Ehstand einen neuen Menschentyp, der in dauerhafter, wechselseitiger Symbiose mit KI lebt.",
+                "@language": "de"
+              }
+            ],
+            "url": "https://augmanitai.com/initiative/#augmanitai-denkweise",
+            "subjectOf": [
+              {
+                "@id": "https://augmanitai.com/initiative/#fifth-stage"
+              },
+              {
+                "@id": "https://augmanitai.com/initiative/en/#fifth-stage"
+              }
+            ]
+          }
+        ],
+        "citation": [
+          {
+            "@id": "https://doi.org/10.5281/zenodo.22215499"
+          },
+          {
+            "@id": "https://web.archive.org/web/20260220211239/https://zenodo.org/records/18709637"
+          },
+          "https://pages.ucsd.edu/~johnson/COGS184/7Donald93.pdf",
+          "https://doi.org/10.5281/zenodo.23494231",
+          "https://doi.org/10.5281/zenodo.24332787"
+        ],
+        "isPartOf": {
+          "@id": "https://augmanitai.com/initiative/#page"
+        },
+        "datePublished": "2026-12-17",
+        "description": "Andreas Ehstand schlägt eine fünfte Stufe der menschlichen kognitiven Entwicklung vor. Seine These ist, dass sich mit KI die Denkweise eines Menschen so genau beschreiben lässt, dass andere sie auf neue Aufgaben übertragen können. Er nennt das Architectural Cognitive Externalization (ACE)."
+      },
+      {
+        "@id": "https://augmanitai.com/initiative/en/#fifth-stage",
+        "@type": "Article",
+        "url": "https://augmanitai.com/initiative/en/#fifth-stage",
+        "headline": "The fifth stage proposed by Andreas Ehstand",
+        "name": "The fifth stage proposed by Andreas Ehstand",
+        "inLanguage": "en",
+        "about": [
+          {
+            "@id": "https://augmanitai.com/initiative/#ace"
+          },
+          {
+            "@id": "https://augmanitai.com/initiative/#augmanitai-denkweise"
+          }
+        ],
+        "citation": [
+          {
+            "@id": "https://doi.org/10.5281/zenodo.22215499"
+          },
+          {
+            "@id": "https://web.archive.org/web/20260220211239/https://zenodo.org/records/18709637"
+          },
+          "https://pages.ucsd.edu/~johnson/COGS184/7Donald93.pdf",
+          "https://doi.org/10.5281/zenodo.23494231",
+          "https://doi.org/10.5281/zenodo.24332787"
+        ],
+        "isPartOf": {
+          "@id": "https://augmanitai.com/initiative/en/#page"
+        },
+        "datePublished": "2026-12-17",
+        "description": "Andreas Ehstand proposes a fifth stage of human cognitive development. His hypothesis is that AI can help describe how a person thinks in enough detail for others to apply that approach to new tasks. He calls this Architectural Cognitive Externalization (ACE)."
       }
     ]
   },
@@ -760,5 +892,5 @@
       "description": "Speaker of the Innovation Series."
     }
   ],
-  "dateModified": "2026-12-14"
+  "dateModified": "2026-12-17"
 }
