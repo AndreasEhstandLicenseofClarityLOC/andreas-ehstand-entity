@@ -52,3 +52,15 @@ For corrections, citation requests, or licensing enquiries:
 ---
 
 *Independent research output. No institutional affiliation is implied by this publication.*
+
+## Private Wealth Voices · 2026 Editor’s Picks
+
+How can a family keep a founder’s experience alive? Prestel & Partner selected Andreas Ehstand’s July essay on local AI for its December 2026 edition. [Ehstand’s essay, pp. 32–39](https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=32) is followed by [the interview with Pierre duPont, p. 40](https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=40). The [contents](https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=2) list all eleven pieces. [Ben McNamara’s editorial](https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=4) explains the selection.
+
+[Both issues](https://augmanitai.com/en/#pwv-picks-2026) · [Publication graph](https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/external-publications.jsonld)
+
+## AI Future Council and Zurich
+
+The [Swiss Future Institute](https://www.swissfutureinstitute.ch/about/ai-future-council/) lists Katrin J. Yuan as chair and Andreas Ehstand as a council member. [Yuan’s public post](https://www.linkedin.com/feed/update/urn:li:activity:7527692056580825089/) and [the Zurich programme](https://www.prestelandpartner.com/pdf/p-and-p-2026-zurich-agenda-73-singlepages.pdf#page=11) document the context. The panel with Yuan on humanoid robots at 11:10 and Ehstand’s talk on AI in family offices at 11:40 were separate sessions on 11 November 2026.
+
+[Original sources](https://augmanitai.com/en/sources/ai-future-council-2026-11-24/#yuan) · [Council graph](https://github.com/AndreasEhstandLicenseofClarityLOC/augmanitai/blob/main/research-index/council-membership.jsonld)

@@ -675,6 +675,24 @@
         },
         "datePublished": "2026-12-17",
         "description": "Andreas Ehstand proposes a fifth stage of human cognitive development. His hypothesis is that AI can help describe how a person thinks in enough detail for others to apply that approach to new tasks. He calls this Architectural Cognitive Externalization (ACE)."
+      },
+      {
+        "@id": "https://augmanitai.com/#pwv-2026-12-32",
+        "@type": "Article",
+        "name": "One Missing Piece of Legacy",
+        "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf#page=32",
+        "pageStart": 32,
+        "pageEnd": 39,
+        "isBasedOn": {
+          "@id": "https://augmanitai.com/#pwv-juli-2026"
+        },
+        "isPartOf": {
+          "@type": "PublicationIssue",
+          "@id": "https://augmanitai.com/#pwv-2026-12",
+          "name": "The Heart of the Family Office · 2026 Editor’s Picks",
+          "url": "https://files.elfsightcdn.com/eafe4a4d-3436-495d-b748-5bdce62d911d/4b87ad36-1658-4073-be2b-c024ef2edad2/P-P_2026_PrivateWealthVoices-December-Edition-V5-SinglePages.pdf",
+          "datePublished": "2026-12"
+        }
       }
     ]
   },
@@ -860,6 +878,15 @@
           "@language": "en"
         }
       ]
+    },
+    {
+      "@id": "https://augmanitai.com/#pwv-2026-12-02"
+    },
+    {
+      "@id": "https://www.linkedin.com/feed/update/urn:li:activity:7527692056580825089/"
+    },
+    {
+      "@id": "https://www.linkedin.com/feed/update/urn:li:activity:7527685725857681408/"
     }
   ],
   "performerIn": [
@@ -892,5 +919,5 @@
       "description": "Speaker of the Innovation Series."
     }
   ],
-  "dateModified": "2026-12-17"
+  "dateModified": "2026-12-26"
 }
